@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "public-it": {
+      "type": "http",
+      "url": "https://public-it.com/mcp"
+    }
+  }
+}
+

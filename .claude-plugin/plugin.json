@@ -1,0 +1,22 @@
+{
+  "name": "public-it",
+  "displayName": "public-it",
+  "version": "1.0.0",
+  "description": "Publish AI-generated HTML and multi-file websites to a live public URL directly from Claude.",
+  "author": {
+    "name": "Public-It",
+    "email": "support@public-it.com",
+    "url": "https://public-it.com"
+  },
+  "homepage": "https://public-it.com",
+  "repository": "https://github.com/public-it-ai/public-it-skill",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "publishing",
+    "websites",
+    "html",
+    "ai-artifacts"
+  ]
+}
+
